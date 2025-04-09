@@ -1,0 +1,1 @@
+The .snakemake file and the results folder were added to .gitignore to ignore temporary files in git and to avoid pushing the results to git.

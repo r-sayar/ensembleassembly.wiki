@@ -9,3 +9,6 @@ MultiQC has been added to the pipeline to summarize results from trimming and QC
 - [ ] Is the per base sequence quality good?
 - [ ] Are read lengths as expected?
 - [ ] Are there any warnings or errors?
+
+### Still needed:
+- bowtie2 report in MultiQC

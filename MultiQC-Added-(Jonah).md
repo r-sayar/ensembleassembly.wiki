@@ -3,14 +3,11 @@ MultiQC has been added to the pipeline to summarize results from trimming and QC
 ### Output
 - Report: `results/qc/multiqc_report.html`
 
-### ✅ What to Check in MultiQC
-- [ ] Was trimming successful?
-- [ ] Are adapters properly removed?
-- [ ] Is the per base sequence quality good?
-- [ ] Are read lengths as expected?
-- [ ] Are there any warnings or errors?
+### MultiQC results:
 
 ![image](https://github.com/user-attachments/assets/509bce40-c568-4eed-a5bf-f9b7ae923f40)
+
+Are the results in percent base sequence content significant?
 
 
 ### Still needed:

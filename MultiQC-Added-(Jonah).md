@@ -10,6 +10,9 @@ MultiQC has been added to the pipeline to summarize results from trimming and QC
 - [ ] Are read lengths as expected?
 - [ ] Are there any warnings or errors?
 
+![image](https://github.com/user-attachments/assets/509bce40-c568-4eed-a5bf-f9b7ae923f40)
+
+
 ### Still needed:
 - bowtie2 report in MultiQC
 

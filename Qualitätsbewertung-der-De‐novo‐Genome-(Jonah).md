@@ -11,6 +11,8 @@
   - `busco_collect`  
 - **Conda-Umgebung:** `workflow/env/busco.yaml`  
 
+<img width="223" alt="image" src="https://github.com/user-attachments/assets/1e626fbc-d6fa-4b64-93c2-594174db27a1" />
+
 ---
 
 #### **QUAST**

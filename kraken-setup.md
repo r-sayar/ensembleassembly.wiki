@@ -4,3 +4,6 @@ cp build/kraken2{,-build,-inspect} ../bin #or manually create resources/bin fold
 
 more information:
 https://github.com/DerrickWood/kraken2/wiki/Manual
+
+downloading their databases:
+https://benlangmead.github.io/aws-indexes/k2

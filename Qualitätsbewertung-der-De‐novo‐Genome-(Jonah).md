@@ -16,12 +16,14 @@
 ---
 
 #### **QUAST**
-- **Status:** Noch nicht integriert  
-- **Geplant:**  
-  - QUAST-Regel erstellen (`quast_run`)  
+- **Status:** Erfolgreich integriert
 - **Conda-Umgebung vorhanden:** `workflow/env/quast.yaml`
 
 ---
 
 ### Nächste Schritte
-- [ ] QUAST-Regel hinzufügen  
+- [ ] Quast und Busco zu multiqc hinzufügen.
+Problem: multiqc erkennt nicht alle 5 Sample als Input.
+![image](https://github.com/user-attachments/assets/34050475-a704-44dd-b1b3-5e114258d059)
+
+Wo liegt der Fehler?

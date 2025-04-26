@@ -3,7 +3,8 @@
 <img width="1284" alt="Screenshot 2025-04-26 at 12 00 04" src="https://github.com/user-attachments/assets/ec2bd424-bd0a-41a1-bc9c-56a65ee8f878" />
 1. DONE
 2. DONE
-
+4. DONE
+5. DONE
 
 Resources:
 https://docs.google.com/document/d/16C8cT-u2Kzdzt4DWYsF6HA8dxjGpy9BN/edit#heading=h.2ujt8g56dll8

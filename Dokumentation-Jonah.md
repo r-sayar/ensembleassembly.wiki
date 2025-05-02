@@ -62,3 +62,21 @@
 - Fehler bei der Erstellung des MultiQC-Reports wurden behoben.  
 - Alle Samples sollten nun korrekt erkannt und ausgewertet werden.
 - Details dazu siehe **Issue #4, #5, #6, #7**.
+
+---
+
+### **MultiQC Reports wurde erweitert**
+- Ein Report **nur für Raw Reads**.
+- Ein Report **mit allen Schritten**.
+- Ein Report **nur mit getrimmten Reads**.
+
+
+
+### **BUSCO Rule wurde mit neuer Lineage verfeinert**
+- Möglichst **spezifisch** (Spezies).
+- **ODB ist noch nicht immer spezifisch genug.**
+- Speziesbestimmung über **NCBI** (Screenshots beachten).
+  - Lineage **selbst wählen oder automatisch suchen lassen.**
+- **Lineage konnte aber nicht als Parameter** übergeben werden.
+
+

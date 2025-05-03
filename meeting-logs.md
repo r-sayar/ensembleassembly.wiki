@@ -71,3 +71,19 @@ Zuerst Fokus auf **BUSCO**, dann **Quast-Ergebnisse** ergänzend berücksichtige
 ### **Zusätzliche Idee**
 - **Extra schlechtes Assembly** erzeugen, um Verbesserungen sichtbar zu machen.
 
+
+
+## Meeting-Notizen vom 02.05
+
+### TODOs
+
+* **F-String & Wildcard**
+
+  * Beispiel anpassen, sodass `f-strings` korrekt mit Wildcards verwendet werden können.
+  * Doppelte Klammer-Nutzung in Beispielen überprüfen (z. B. `{{sample}}` → korrekt darstellen).
+
+* **Busco Download-Verhalten verbessern**
+
+  * `--download`-Flag soll ausschließlich den Download auslösen, ohne weitere Ausführung.
+  * Nutzung von `-l` zum Spezifizieren des Pfads zur gewünschten Lineage.
+  * Ziel: Lineage-Dateien sollen **nur einmalig heruntergeladen** werden (Caching vermeiden).

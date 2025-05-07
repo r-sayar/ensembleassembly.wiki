@@ -87,3 +87,8 @@ Zuerst Fokus auf **BUSCO**, dann **Quast-Ergebnisse** ergänzend berücksichtige
   * `--download`-Flag soll ausschließlich den Download auslösen, ohne weitere Ausführung.
   * Nutzung von `-l` zum Spezifizieren des Pfads zur gewünschten Lineage.
   * Ziel: Lineage-Dateien sollen **nur einmalig heruntergeladen** werden (Caching vermeiden).
+
+## Meeting Notizen: 
+- Punkt 9 und 10 weitestgehend vorbereiten. 
+- Busco Rule kann erneut verwendet werden.
+- Auch die neuen Busco und Quast dann in multiqc_all (eindeutige Benennung).

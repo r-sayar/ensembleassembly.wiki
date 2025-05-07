@@ -79,4 +79,10 @@
   - Lineage **selbst wählen oder automatisch suchen lassen.**
 - **Lineage konnte aber nicht als Parameter** übergeben werden.
 
+* **Busco Download-Verhalten verbessert**
+
+  * `--download`-Flag soll ausschließlich den Download auslösen, ohne weitere Ausführung.
+  * Nutzung von `-l` zum Spezifizieren des Pfads zur gewünschten Lineage.
+  * Ziel: Lineage-Dateien sollen **nur einmalig heruntergeladen** werden (Caching vermeiden).
+
 

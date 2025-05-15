@@ -15,3 +15,8 @@ wget -P resources https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_
 
 mv "download?include_annotation_type=GENOME_FASTA" GRCh38_data.zip
 unzip GRCh38_data.zip -d GRCh38_data
+
+
+
+For some reason you need to write the command like this:
+snakemake --cores all --use-conda --conda-frontend conda

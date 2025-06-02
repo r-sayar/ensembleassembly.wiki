@@ -15,6 +15,41 @@ wget -P resources https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_
 
 mv "download?include_annotation_type=GENOME_FASTA" GRCh38_data.zip
 
+Creating a screen session for background tasks:
+
+# How to use GNU Screen
+
+## Start a new screen session
+screen -S mysession
+# (Replace 'mysession' with any name you like.)
+
+## Detach from the current screen session
+# Press:
+Ctrl+a d
+# (Hold Ctrl, press 'a', release both, then press 'd'.)
+
+## List all screen sessions
+screen -ls
+
+## Reattach to a screen session
+screen -r mysession
+# (Or use the session ID from 'screen -ls'.)
+
+## Kill a screen session
+# First, reattach and type 'exit' or press Ctrl+d,
+# or from outside any session:
+screen -S mysession -X quit
+# (Replace 'mysession' with your session name or ID.)
+
+
+
+
+"Lab"book: 
+created a snakemake test in the screen: snakemake_test
+
+
+
+
 unzip GRCh38_data.zip -d GRCh38_data
 
 
